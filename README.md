@@ -1,4 +1,4 @@
-# Beginner Git Commands
+# Properly Utilizing GitHub
 
 
 
