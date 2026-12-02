@@ -1,3 +1,4 @@
+# Properly Utilizing GitHub
 ## Helpful Learning Resources
   - Git Documentation 
     - (https://git-scm.com/doc)
