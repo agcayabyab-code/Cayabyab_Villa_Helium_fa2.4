@@ -1,1 +1,3 @@
-Beginner Git Commands
+# Beginner Git Commands
+
+## Git Best Practices
